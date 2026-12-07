@@ -1,6 +1,6 @@
 # KAO-AI-01 Local Inference Benchmark
 
-KAO-AI-01 exports repeatable synthetic prompts and scores saved model responses. It measures correctness and JSON conformance for three small workloads that matter when choosing a model to run locally: task routing, structured extraction, and grounded questions. Both commands run offline with the Python standard library.
+KAO-AI-01 exports repeatable synthetic prompts and scores saved model responses. It measures correctness and JSON conformance on task routing, structured extraction, and grounded questions. Both commands run offline with the Python standard library.
 
 ## Quick start
 
@@ -16,7 +16,7 @@ The exporter produces 25 JSON Lines records with the case ID, fixture digest, sp
 
 ## Score your own saved responses
 
-Export the request records and run them through a model client you control. Write one JSON object per response line with the following fields:
+Export the request records and run them through a model client you control. Write one JSON object per response line and include the fields below.
 
 | Field | Value |
 | --- | --- |
